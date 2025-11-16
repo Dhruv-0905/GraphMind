@@ -47,7 +47,10 @@ GraphMind answers complex questions about social network dynamics by integrating
    - Static graph generation for stable rendering
 
 ---
+## Demonstration
 
+![Demo GIF](./assets/demo4.gif)
+---
 ## Architecture
 
 GraphMind is built on a modern, modular Python stack designed for scalability and cutting-edge analytics:
